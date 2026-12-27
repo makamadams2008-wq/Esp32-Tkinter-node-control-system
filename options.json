@@ -1,0 +1,21 @@
+{
+  "stage": [
+    "Design",
+    "Construction",
+    "Assembly",
+    "Trialing and testing"
+  ],
+  "tool": [
+    "Fusion",
+    "Onshape",
+    "VS Code"
+  ],
+  "type": [
+    "New feature",
+    "Roadblock",
+    "Test result",
+    "Reference",
+    "General progress"
+  ],
+  "part": []
+}
